@@ -44,7 +44,6 @@ The project uses the publicly available dataset:
 
 - Dataset: https://zenodo.org/records/15310106
 - Research paper: https://pmc.ncbi.nlm.nih.gov/articles/PMC12206052/
-- GitHub repository: https://github.com/annavrani/Delivering-Data
 
 The dataset represents pharmaceutical last-mile delivery operations and contains nine daily delivery instances, with approximately 60–85 delivery requests per day.
 
